@@ -1,0 +1,6 @@
+name: ctt-lean-engineer
+model_api: google-cloud/claude-opus-5-5
+serve: python3 {src}/serve.py
+env:
+  MAX_OUTPUT_TOKENS: "16000"
+  TOOL_OUTPUT_CHARS: "12000"
